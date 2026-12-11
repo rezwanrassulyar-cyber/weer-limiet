@@ -1,0 +1,6 @@
+{
+  "name": "weer-limiet",
+  "version": "0.1.0",
+  "description": "Weer-achtergrond die laat zien hoeveel van je Claude-gebruikslimiet er nog over is",
+  "types": "./types/index.d.ts"
+}
